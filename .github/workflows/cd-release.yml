@@ -94,7 +94,7 @@ jobs:
           {{/pull_requests._no_label}}
           {{/pull_requests._no_label.length}}
     - name: "Github Release"
-      uses: softprops/action-gh-release@v3.0.4
+      uses: softprops/action-gh-release@v3.0.5
       env:
         GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
       with:
